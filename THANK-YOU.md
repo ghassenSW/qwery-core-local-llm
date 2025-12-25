@@ -9,7 +9,7 @@ Qwery would not be possible without the support and assistance of other open-sou
 Framework for developing applications powered by large language models, enabling our AI-driven query generation and agents.
 
 https://www.langchain.com
-
+ 
 ## Core Technologies
 
 **React**
